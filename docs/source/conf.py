@@ -103,6 +103,9 @@ html_theme_path = ["../.."]
 # They are copied to the output’s _static directory.
 html_static_path = ["_static"]
 
+# These paths are relative to html_static_path
+html_css_files = ["css/custom.css"]
+
 # Theme options are theme-specific and customize the look and feel of a theme
 # further.  For a list of options available for the theme, see the
 # documentation.
